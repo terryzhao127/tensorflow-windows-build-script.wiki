@@ -1,5 +1,3 @@
-# Patches
-
 Several patches are applied during buiding Tensorflow. Details of them are described below.
 
 * [Eigen Patch](#eigen-patch)
