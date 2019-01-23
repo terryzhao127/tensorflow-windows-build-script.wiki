@@ -8,7 +8,9 @@ Several patches are applied during buiding Tensorflow. Details of them are descr
 * **Versions needed to be patched:** `v1.12.0`, `v1.11.0`
 * **Behavior without being patched:** An error will occur related to `eigen` during building with Bazel.
 * **Expected behavior:** Building normally
-* **Reference:** [[Update 1] How to build and install TensorFlow GPU/CPU for Windows from source code using bazel and Python 3.6](https://medium.com/@amsokol.com/update-1-how-to-build-and-install-tensorflow-gpu-cpu-for-windows-from-source-code-using-bazel-and-c2e86fec9ef2#23b5)
+* **References:**
+  * [[Update 1] How to build and install TensorFlow GPU/CPU for Windows from source code using bazel and Python 3.6](https://medium.com/@amsokol.com/update-1-how-to-build-and-install-tensorflow-gpu-cpu-for-windows-from-source-code-using-bazel-and-c2e86fec9ef2#23b5)
+  * [tensorflow/tensorflow issue #19198: __hadd() is ambiguous when EIGEN_CUDA_ARCH >= 530](https://github.com/tensorflow/tensorflow/issues/19198)
 
 ## C++ Symbol Patch
 
