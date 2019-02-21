@@ -1,7 +1,7 @@
 Although it is not in the scope of what this script does, this page will give you some advice on how to use the built results on Windows. We are very glad to see your contributions to this page. 
 
 * [Building the pip package](#building-the-pip-package)
-* [Building C++ library](#building-the-c-library)
+* [Building C++ library](#building-c-library)
 
 ## Building the pip package
 
