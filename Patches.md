@@ -5,7 +5,7 @@ Several patches are applied during buiding Tensorflow. Details of them are descr
 
 ## Eigen Patch
 
-* **Versions needed to be patched:** `v1.13.1`, `v1.12.0`, `v1.11.0`
+* **Versions needed to be patched:** `v1.12.0`, `v1.11.0`
 * **Behavior without being patched:** An error will occur related to `eigen` during building with Bazel.
 * **Expected behavior:** Building normally
 * **References:**
